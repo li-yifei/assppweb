@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@mercuryworkshop/wisp-js": "^0.4.1",
-    "adm-zip": "^0.5.16",
+    "adm-zip": "^0.6.1",
     "bplist-creator": "^0.1.1",
     "bplist-parser": "^0.3.2",
     "express": "^4.21.2",
